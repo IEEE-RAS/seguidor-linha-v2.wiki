@@ -1,1 +1,0 @@
-[Uso](https://github.com/IEEE-RAS/seguidor-linha-v2/wiki/Uso)
