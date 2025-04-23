@@ -1,6 +1,8 @@
 # Seguidor de Linha v2
 
 Segunda versão de robô seguidor de linha.
+\
+![montagem estrutura seguido v2](/docs/snapshot1.png)
 
 ## O que é?
 
