@@ -2,7 +2,7 @@
 
 Segunda versão de robô seguidor de linha.
 \
-![montagem estrutura seguido v2](/docs/snapshot1.png)
+![montagem estrutura seguido v2](https://github.com/IEEE-RAS/seguidor-linha-v2/blob/main/docs/snapshot1.png)
 
 ## O que é?
 
